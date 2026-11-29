@@ -1,53 +1,83 @@
-# Chạm Hoa
+ # Chạm Hoa — Website bán hoa tươi trực tuyến
 
-Website bán hoa tươi trực tuyến 
+## 1. Mô tả dự án
+Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dàng với tông màu hồng – kem chủ đạo , thân thiện với người dùng , cho phép người dùng xem đa dạng các mẫu hoa theo chủ đề đi kèm những chức năng trải nghiệm khác nhau
 
-## Thành viên nhóm
-1. Lê Minh Hà
-2. Vũ Bảo Hân
-3. Nguyễn Kim Chi
-4. Ngô Thị Linh Chi
+- **Link Demo:** `https://ririchiyo115-jpg.github.io/WEB-Cham-Hoa/`
 
-## Các chức năng chính
+## 2. Thành viên và phân công công việc
+
+| STT | Họ và tên | Công việc phụ trách |
+| :---: | :--- | :--- |
+| 1 | Lê Minh Hà - NT | Trang chủ , Pop-up ưu đãi, Về chúng tôi|
+| 2 | Vũ Bảo Hân | Giỏ hàng , Thanh toán , Live chat |
+| 3 | Nguyễn Kim Chi | Cửa hàng , Tìm kiếm , Wishlist |
+| 4 | Ngô Thị Linh Chi | Viết bài cho mục tin tức / hỗ trợ đặt hàng / thanh toán /khai trương , Quick view , Liên hệ |
+
+## 3. Các chức năng chính
 
 **Trang chủ (`index.html`)**
-- Hiển thị banner, các chủ đề hoa (Tình yêu, Tốt nghiệp, Khai trương), top bán chạy, ưu đãi tuần này và bài viết tin tức.
-- Bấm vào chủ đề, mục bán chạy hoặc ưu đãi sẽ chuyển thẳng sang đúng danh mục bên trang cửa hàng.
-- Có pop-up ưu đãi và form đăng nhập/đăng ký.
+- Hiển thị banner, thanh cam kết dịch vụ, khám phá theo chủ đề, top hoa bán chạy, ưu đãi tuần này và bài viết tin tức.
+- Điều hướng trực tiếp từ các chủ đề, mục bán chạy hoặc ưu đãi sang đúng danh mục tại trang Cửa hàng.
+- Tích hợp pop-up khuyến mãi .
 
 **Cửa hàng (`products.html`)**
-- Lọc sản phẩm theo từng danh mục, lưu lại mục đang chọn bằng `localStorage`.
-- Tìm kiếm theo tên hoa, màu sắc và loại hoa.
-- Sắp xếp theo giá (tăng dần, giảm dần hoặc mặc định).
+- Lọc sản phẩm theo danh mục (Tất cả, Hoa Tình Yêu, Hoa Tốt Nghiệp, Hoa Khai Trương, Top Bán Chạy, Khuyến Mãi).
+- Tìm kiếm theo tên bó hoa, màu sắc và loài hoa.
+- Sắp xếp sản phẩm theo giá tăng dần, giảm dần hoặc mặc định.
 
 **Chi tiết sản phẩm (`chi-tiet-sp.html`)**
-- Lấy dữ liệu từng bó hoa theo `id` trên đường link, tự tính giá sau khi giảm.
-- Gợi ý các bó hoa tương tự cùng dịp tặng.
+- Tải thông tin chi tiết bó hoa, tự động tính và hiển thị giá sau giảm.
+- Gợi ý sản phẩm tương tự cùng dịp tặng.
 - Chọn số lượng, thêm vào giỏ hàng và lưu vào danh sách yêu thích.
 
 **Các trang khác**
-- Giỏ hàng (`cart.html`), danh sách yêu thích (`yeu-thich.html`), tin tức (`news.html`), giới thiệu (`about.html`), liên hệ (`contact.html`) và các trang hướng dẫn/chính sách.
+- Giỏ hàng (`cart.html`), Danh sách yêu thích (`yeu-thich.html`), Tin tức (`news.html`), giới thiệu (`about.html`), liên hệ (`contact.html`), hỗ trợ chat (`chat.js`) và các trang hướng dẫn/chính sách.
 
-## Công nghệ sử dụng
-- HTML, CSS, JavaScript
-- Bootstrap 4, jQuery, Font Awesome
-- Google Fonts (`Nunito`, `Playfair Display`)
-- `localStorage` để lưu giỏ hàng, danh sách yêu thích, danh mục và từ khóa tìm kiếm
+## 4. Công nghệ sử dụng
 
-## Cấu trúc thư mục
+- **Ngôn ngữ:** HTML5, CSS3 , JavaScript
+- **Thư viện & Framework:**
+  - Bootstrap 4.5.2 
+  - jQuery 3.5.1 
+  - Popper.js 1.16.1
+  - Font Awesome 5.15.1 
+- **Font chữ:** Google Fonts (`Nunito`, `Playfair Display`)
+- **API tích hợp:** VietQR (`https://img.vietqr.io/`) để tự động tạo mã QR chuyển khoản ngân hàng theo tổng tiền và mã đơn hàng trong bước thanh toán
+- **Lưu trữ phía trình duyệt:**
+  - `localStorage`: lưu giỏ hàng , lịch sử đơn hàng , danh sách yêu thích , danh mục và từ khóa tìm kiếm , lịch sử hội thoại và số điện thoại khách hàng 
+  - `sessionStorage`: giữ trạng thái đóng/mở của khung Livechat khi người dùng chuyển trang trong cùng phiên
 
-```text
-├── index.html          # Trang chủ
-├── products.html       # Cửa hàng
-├── chi-tiet-sp.html    # Chi tiết sản phẩm
-├── cart.html           # Giỏ hàng
-├── yeu-thich.html      # Danh sách yêu thích
-├── news.html           # Tin tức
-├── about.html          # Giới thiệu
-├── contact.html        # Liên hệ
-├── main.css            # CSS chính
-├── main.js             # JS chung (hiệu ứng, pop-up, wishlist)
-├── cart.js             # Xử lý giỏ hàng
-├── chat.js             # Hỗ trợ chat
-└── images/             # Ảnh sản phẩm và banner
-```
+## 5. Hướng dẫn chạy dự án
+
+1. Tải mã nguồn về máy hoặc clone repository từ GitHub:
+   ```bash
+   git clone [https://github.com/ririchiyo115-jpg/WEB-Cham-Hoa.git]
+   ```
+2. Mở thư mục dự án bằng **Visual Studio Code**.
+3. Chạy dự án bằng một trong hai cách:
+   - **Cách 1 (Khuyên dùng):** Cài đặt tiện ích **Live Server** trong VS Code, chuột phải vào file `index.html` và chọn **Open with Live Server**.
+   - **Cách 2:** Mở trực tiếp file `index.html` bằng trình duyệt web (Chrome, Edge, Safari...).
+   **Lưu ý:* Cần có kết nối Internet để tải các thư viện CDN (Bootstrap, jQuery, Font Awesome, Google Fonts) và tạo mã QR thanh toán qua VietQR.
+
+## 6. Nguồn thư viện, hình ảnh, biểu tượng và mã nguồn tham khảo
+
+### Thư viện & API
+- **Bootstrap 4.5.2:** https://getbootstrap.com/docs/4.5/
+- **jQuery 3.5.1:** https://jquery.com/
+- **Popper.js 1.16.1:** https://popper.js.org/
+- **Google Fonts (`Nunito`, `Playfair Display`):** https://fonts.google.com/
+- **VietQR Image API** (tạo mã QR chuyển khoản tự động trong `cart.js`): https://vietqr.io/
+
+### Biểu tượng (Icons)
+- **Font Awesome 5.15.1 Free** (các icon đồng hồ, hotline, tìm kiếm, tài khoản, giỏ hàng, yêu thích, cam kết dịch vụ, nút xóa, biểu tượng cửa sổ Livechat): https://fontawesome.com/
+
+### Hình ảnh
+- **Logo, Banner và Pop-up 
+- **Ảnh sản phẩm hoa và chủ đề 
+- **Ảnh bài viết tin tức 
+
+### Đoạn mã & Tài liệu tham khảo
+
+
+
