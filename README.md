@@ -32,7 +32,7 @@ Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dà
 - Chọn số lượng, thêm vào giỏ hàng và lưu vào danh sách yêu thích.
 
 **Các trang khác**
-- Giỏ hàng (`cart.html`), Danh sách yêu thích (`yeu-thich.html`), Tin tức (`news.html`), giới thiệu (`about.html`), liên hệ (`contact.html`), hỗ trợ chat (`chat.js`) và các trang hướng dẫn/chính sách.
+- Giỏ hàng (`cart.html`; thêm vào giỏ hàng), danh sách yêu thích (`yeu-thich.html` ; hiển thị các sản phẩm yêu thích), tin tức (`news.html`; bài báo liên quan tới hoa), giới thiệu (`about.html`), liên hệ (`contact.html`), hỗ trợ chat (`chat.js`) và các trang hướng dẫn/chính sách phục vụ khách hàng
 
 ## 4. Công nghệ sử dụng
 
@@ -73,9 +73,8 @@ Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dà
 - **Font Awesome 5.15.1 Free** (các icon đồng hồ, hotline, tìm kiếm, tài khoản, giỏ hàng, yêu thích, cam kết dịch vụ, nút xóa, biểu tượng cửa sổ Livechat): https://fontawesome.com/
 
 ### Hình ảnh
-- **Logo, Banner và Pop-up 
-- **Ảnh sản phẩm hoa và chủ đề 
-- **Ảnh bài viết tin tức 
+- **Logo, Banner và Pop-up : Tự thiết kế thông qua Canva (canva.com) 
+- **Ảnh các sản phẩm hoa , chủ đề và ảnh hiện trên tin tức : Pinterest , tổng hợp và tham khảo từ các nguồn hình ảnh trực tuyến công khai trên Google (Google Images) 
 
 ### Đoạn mã & Tài liệu tham khảo
 
