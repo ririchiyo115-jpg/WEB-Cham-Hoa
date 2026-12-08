@@ -1,12 +1,10 @@
 /* ==========================================================
    CHẠM HOA - CỬA SỔ LIVECHAT
-   Chỉ cần thêm  <script src="chat.js"></script>  vào cuối mỗi trang.
-   Không cần sửa HTML/CSS, widget tự tạo giao diện.
    ========================================================== */
 (function () {
     'use strict';
 
-    /* ==================== CẤU HÌNH (sửa theo shop) ==================== */
+    /* ==================== CẤU HÌNH ==================== */
     var CFG = {
         name: 'Chạm Hoa',
         hotline: '1900 2006',
@@ -21,7 +19,6 @@
     var SEEN_KEY = 'chamhoa_chat_seen';   // đã mở chat lần nào chưa
 
     /* ==================== KỊCH BẢN TRẢ LỜI TỰ ĐỘNG ==================== */
-    // keys: từ khóa KHÔNG DẤU, chữ thường. Luật đứng trước được ưu tiên.
     var RULES = [
         { keys: ['nhan vien', 'tu van vien', 'gap nguoi', 'nguoi that', 'goi lai'],
           text: 'Mình sẽ chuyển bạn tới nhân viên tư vấn. Bạn để lại số điện thoại ở đây, hoặc gọi hotline ' + CFG.hotline + ' (' + CFG.openHours + ') nhé.' },

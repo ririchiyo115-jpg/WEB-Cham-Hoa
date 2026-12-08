@@ -174,7 +174,7 @@ $(document).ready(function () {
     });
 
     /* ==================== THANH TOÁN (CHECKOUT) ==================== */
-    // >>> NHÓM SỬA THÔNG TIN NHẬN TIỀN Ở ĐÂY <<<
+    
     var BANK_ID = 'MB';                 // mã ngân hàng theo VietQR: MB, VCB, TCB, ACB, BIDV...
     var BANK_ACCOUNT = '0123456789';    // số tài khoản
     var BANK_OWNER = 'CHAM HOA';        // tên chủ tài khoản (không dấu)
