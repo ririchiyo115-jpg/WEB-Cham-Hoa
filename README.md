@@ -73,10 +73,20 @@ Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dà
 - **Font Awesome 5.15.1 Free** (các icon đồng hồ, hotline, tìm kiếm, tài khoản, giỏ hàng, yêu thích, cam kết dịch vụ, nút xóa, biểu tượng cửa sổ Livechat): https://fontawesome.com/
 
 ### Hình ảnh
-- **Logo, Banner và Pop-up : Tự thiết kế thông qua Canva (canva.com) 
-- **Ảnh các sản phẩm hoa , chủ đề và ảnh hiện trên tin tức : Pinterest , tổng hợp và tham khảo từ các nguồn hình ảnh trực tuyến công khai trên Google (Google Images) 
+- **Logo, Banner và Pop-up :** Tự thiết kế thông qua Canva (canva.com) 
+- **Ảnh các sản phẩm hoa , chủ đề và ảnh hiện trên tin tức :** Pinterest , tổng hợp và tham khảo từ các nguồn hình ảnh trực tuyến công khai trên Google (Google Images) 
 
 ### Đoạn mã & Tài liệu tham khảo
+- **FlowerCorner.vn:** [https://flowercorner.vn/](https://flowercorner.vn/) — Tham khảo bố cục section trang chủ và cách sắp xếp danh mục hoa theo chủ đề.
+- **MDN Web Docs:** [https://developer.mozilla.org/](https://developer.mozilla.org/) — Tra cứu HTML, CSS, JavaScript và localStorage.
+- **W3Schools:** [https://www.w3schools.com/](https://www.w3schools.com/) — Tham khảo cú pháp HTML cơ bản, form và hiệu ứng CSS.
+- **Bootstrap 4.5:** [https://getbootstrap.com/docs/4.5/](https://getbootstrap.com/docs/4.5/) — Tham khảo bố cục và modal (đăng nhập/đăng ký, pop-up khuyến mãi).
+- **FlowerCorner.vn:** https://flowercorner.vn/ - Tham khảo bố cục trang chủ, cách trình bày và phân chia tin tức hoa theo chủ đề, dịp tặng.
+- **Potico.vn:** https://potico.vn/ - Tham khảo cách trình bày thông tin liên hệ, chính sách mua hàng, đổi trả, thanh toán.
+- **123Flower.vn:** https://123flower.vn/ - Tham khảo thông tin giao hàng và trải nghiệm mua hoa trên website.
+- **Hoa24h.vn:** - https://hoa24h.vn/danh-muc/bo-hoa/ - Tham khảo bố cục và cách trình bày trang cửa hàng về lưới thẻ sản phẩm, hình ảnh, mô tả, giá bán.
+- **Sapo:** - https://www.sapo.vn/blog/cac-buoc-mo-shop-hoa-tuoi-online - Tham khảo đặc điểm thị trường hoa online (dịp mua cao điểm, nhu cầu về ý nghĩa loài hoa, vai trò của hình ảnh sản phẩm).
+
 
 
 
